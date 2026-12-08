@@ -84,6 +84,6 @@ Outside of technology, you'll usually find me climbing, running or exploring the
 ## Let's connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-234B3B?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jan-kornienko/)
-[![Email](https://img.shields.io/badge/Email-234B3B?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:jan.kornienko@icloud.com)
+[![Email](https://img.shields.io/badge/Email-234B3B?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:jan.kornienko+gh@icloud.com)
 
 *Building software with purpose.*
